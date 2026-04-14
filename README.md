@@ -48,5 +48,5 @@ A desktop-based Library Management System built using Java Swing and MySQL to ma
 
 ```
 javac library/*.java
-java -cp ".;mysql-connector-j-8.3.0.jar" library.Main
+java -cp ".;mysql-connector-j-9.6.0.jar" library.Main
 ```
